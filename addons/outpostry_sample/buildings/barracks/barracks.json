@@ -1,0 +1,287 @@
+{
+ "building": "barracks",
+ "tiles": 3,
+ "tileSize": [
+  32,
+  16
+ ],
+ "frame": [
+  132,
+  110
+ ],
+ "options": {
+  "floors": 2,
+  "theme": "forest",
+  "team": "#c8402f",
+  "night": false,
+  "seed": 4
+ },
+ "frames": [
+  {
+   "name": "barracks_build1_SW",
+   "state": "build1",
+   "direction": "SW",
+   "x": 0,
+   "y": 0,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_build1_NW",
+   "state": "build1",
+   "direction": "NW",
+   "x": 132,
+   "y": 0,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_build1_NE",
+   "state": "build1",
+   "direction": "NE",
+   "x": 264,
+   "y": 0,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_build1_SE",
+   "state": "build1",
+   "direction": "SE",
+   "x": 396,
+   "y": 0,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_build2_SW",
+   "state": "build2",
+   "direction": "SW",
+   "x": 0,
+   "y": 110,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_build2_NW",
+   "state": "build2",
+   "direction": "NW",
+   "x": 132,
+   "y": 110,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_build2_NE",
+   "state": "build2",
+   "direction": "NE",
+   "x": 264,
+   "y": 110,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_build2_SE",
+   "state": "build2",
+   "direction": "SE",
+   "x": 396,
+   "y": 110,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_intact_SW",
+   "state": "intact",
+   "direction": "SW",
+   "x": 0,
+   "y": 220,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_intact_NW",
+   "state": "intact",
+   "direction": "NW",
+   "x": 132,
+   "y": 220,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_intact_NE",
+   "state": "intact",
+   "direction": "NE",
+   "x": 264,
+   "y": 220,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_intact_SE",
+   "state": "intact",
+   "direction": "SE",
+   "x": 396,
+   "y": 220,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_damaged_SW",
+   "state": "damaged",
+   "direction": "SW",
+   "x": 0,
+   "y": 330,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_damaged_NW",
+   "state": "damaged",
+   "direction": "NW",
+   "x": 132,
+   "y": 330,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_damaged_NE",
+   "state": "damaged",
+   "direction": "NE",
+   "x": 264,
+   "y": 330,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_damaged_SE",
+   "state": "damaged",
+   "direction": "SE",
+   "x": 396,
+   "y": 330,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_ruined_SW",
+   "state": "ruined",
+   "direction": "SW",
+   "x": 0,
+   "y": 440,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_ruined_NW",
+   "state": "ruined",
+   "direction": "NW",
+   "x": 132,
+   "y": 440,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_ruined_NE",
+   "state": "ruined",
+   "direction": "NE",
+   "x": 264,
+   "y": 440,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  },
+  {
+   "name": "barracks_ruined_SE",
+   "state": "ruined",
+   "direction": "SE",
+   "x": 396,
+   "y": 440,
+   "w": 132,
+   "h": 110,
+   "pivot": [
+    66,
+    80
+   ]
+  }
+ ],
+ "scale": 1,
+ "images": {
+  "colour": "barracks.png",
+  "shadow": "barracks_shadow.png",
+  "teamMask": "barracks_team.png"
+ }
+}
