@@ -1,0 +1,287 @@
+{
+ "building": "tower",
+ "tiles": 1,
+ "tileSize": [
+  64,
+  32
+ ],
+ "frame": [
+  136,
+  156
+ ],
+ "options": {
+  "floors": 2,
+  "theme": "forest",
+  "team": "#c8402f",
+  "night": false,
+  "seed": 4
+ },
+ "frames": [
+  {
+   "name": "tower_build1_SW",
+   "state": "build1",
+   "direction": "SW",
+   "x": 0,
+   "y": 0,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_build1_NW",
+   "state": "build1",
+   "direction": "NW",
+   "x": 136,
+   "y": 0,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_build1_NE",
+   "state": "build1",
+   "direction": "NE",
+   "x": 272,
+   "y": 0,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_build1_SE",
+   "state": "build1",
+   "direction": "SE",
+   "x": 408,
+   "y": 0,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_build2_SW",
+   "state": "build2",
+   "direction": "SW",
+   "x": 0,
+   "y": 156,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_build2_NW",
+   "state": "build2",
+   "direction": "NW",
+   "x": 136,
+   "y": 156,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_build2_NE",
+   "state": "build2",
+   "direction": "NE",
+   "x": 272,
+   "y": 156,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_build2_SE",
+   "state": "build2",
+   "direction": "SE",
+   "x": 408,
+   "y": 156,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_intact_SW",
+   "state": "intact",
+   "direction": "SW",
+   "x": 0,
+   "y": 312,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_intact_NW",
+   "state": "intact",
+   "direction": "NW",
+   "x": 136,
+   "y": 312,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_intact_NE",
+   "state": "intact",
+   "direction": "NE",
+   "x": 272,
+   "y": 312,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_intact_SE",
+   "state": "intact",
+   "direction": "SE",
+   "x": 408,
+   "y": 312,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_damaged_SW",
+   "state": "damaged",
+   "direction": "SW",
+   "x": 0,
+   "y": 468,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_damaged_NW",
+   "state": "damaged",
+   "direction": "NW",
+   "x": 136,
+   "y": 468,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_damaged_NE",
+   "state": "damaged",
+   "direction": "NE",
+   "x": 272,
+   "y": 468,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_damaged_SE",
+   "state": "damaged",
+   "direction": "SE",
+   "x": 408,
+   "y": 468,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_ruined_SW",
+   "state": "ruined",
+   "direction": "SW",
+   "x": 0,
+   "y": 624,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_ruined_NW",
+   "state": "ruined",
+   "direction": "NW",
+   "x": 136,
+   "y": 624,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_ruined_NE",
+   "state": "ruined",
+   "direction": "NE",
+   "x": 272,
+   "y": 624,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  },
+  {
+   "name": "tower_ruined_SE",
+   "state": "ruined",
+   "direction": "SE",
+   "x": 408,
+   "y": 624,
+   "w": 136,
+   "h": 156,
+   "pivot": [
+    68,
+    128
+   ]
+  }
+ ],
+ "scale": 2,
+ "images": {
+  "colour": "tower.png",
+  "shadow": "tower_shadow.png",
+  "teamMask": "tower_team.png"
+ }
+}
